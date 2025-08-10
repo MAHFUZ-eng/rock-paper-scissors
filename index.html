@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rock Paper Scissors — Game</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Rock · Paper · Scissors</h1>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score">
+        <div class="label">You</div>
+        <div id="player-score" class="value">0</div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="score">
+        <div class="label">Computer</div>
+        <div id="computer-score" class="value">0</div>
+      </div>
+    </section>
+
+    <section class="choices" aria-label="Make your choice">
+      <button class="choice" data-move="rock" aria-label="Choose rock">
+        ✊ <span class="choice-label">Rock</span>
+      </button>
+      <button class="choice" data-move="paper" aria-label="Choose paper">
+        ✋ <span class="choice-label">Paper</span>
+      </button>
+      <button class="choice" data-move="scissors" aria-label="Choose scissors">
+        ✌️ <span class="choice-label">Scissors</span>
+      </button>
+    </section>
+
+    <section class="result" aria-live="polite">
+      <div class="round">
+        <div class="round-choice">
+          <div class="who">You</div>
+          <div id="player-move" class="move">—</div>
+        </div>
+
+        <div class="round-vs">→</div>
+
+        <div class="round-choice">
+          <div class="who">Computer</div>
+          <div id="computer-move" class="move">—</div>
+        </div>
+      </div>
+
+      <div id="outcome" class="outcome">Make your move</div>
+    </section>
+
+    <section class="controls">
+      <button id="reset">Reset</button>
+      <label class="toggle">
+        <input id="sound-toggle" type="checkbox" checked />
+        <span>Sound</span>
+      </label>
+    </section>
+
+    <footer class="footer">
+      <small>First to 5 wins the match. Created by Mahfuz 😊</small>
+      <p>Contact: <a href="https://www.facebook.com/mahfuz.khan.asif.2024">Facebook</a></p>
+    </footer>
+  </main>
+
+  <script src="JS/javascript.js"></script>
+</body>
+</html>
